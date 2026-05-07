@@ -194,6 +194,6 @@ export const en = {
       english: "English",
       indonesian: "Indonesian",
     },
-  } as const;
+  } ;
   
   export type Dictionary = typeof en;

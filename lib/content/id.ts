@@ -1,6 +1,6 @@
 import type { Dictionary } from "./en";
 
-export const id: Dictionary = {
+export const id = {
   meta: {
     title: "Wahyu Adi Pratama — Business Systems Engineer",
     description:
@@ -196,4 +196,4 @@ export const id: Dictionary = {
     english: "Inggris",
     indonesian: "Indonesia",
   },
-};
+} satisfies Dictionary;;
